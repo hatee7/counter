@@ -1,0 +1,67 @@
+/* styles.css */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #0f0f1a;
+  color: white;
+  font-family: system-ui, sans-serif;
+  gap: 40px;
+}
+
+.counter {
+  font-size: 96px;
+  font-weight: bold;
+  min-width: 180px;
+  text-align: center;
+  margin: 0;
+}
+
+.big-button {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: none;
+  font-size: 72px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.big-button.plus {
+  background: #00d084;
+}
+
+.big-button.plus:hover {
+  background: #00b874;
+  transform: scale(1.08);
+}
+
+.big-button:active {
+  transform: scale(0.95);
+}
+
+.small-button {
+  padding: 12px 28px;
+  font-size: 22px;
+  border-radius: 999px;
+  border: 2px solid #555;
+  background: transparent;
+  color: #aaa;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.small-button:hover {
+  background: #222;
+  color: white;
+  border-color: #777;
+}
+
+.small-button:active {
+  transform: scale(0.92);
+}
